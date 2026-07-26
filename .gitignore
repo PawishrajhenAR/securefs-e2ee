@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build
+cpp_core/build/
+*.o
+*.a
+
+# Storage & secrets
+storage/files/*
+!storage/files/.gitkeep
+storage/keys/*
+!storage/keys/.gitkeep
+storage/app.db
+storage/logs/*.log
+*.pem
+!cpp_core/tests/fixtures/*.pem
+
+# Local archives / dumps
+*.zip
+saravana.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
